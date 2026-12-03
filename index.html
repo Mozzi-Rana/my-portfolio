@@ -58,8 +58,8 @@ h2{font-size:clamp(22px,4.6vw,40px);margin-bottom:16px}
 .card h3{font-size:15px;margin:14px 0 8px}
 .card p{color:var(--mu);font-size:14px}
 .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:24px;background:rgba(31,201,138,.14);border:1px solid var(--ln)}
-.hs{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 18px;-webkit-overflow-scrolling:touch}
-.hs .card{flex:0 0 min(82vw,340px);scroll-snap-align:start}
+.hs{display:flex;flex-direction:column;gap:20px;padding:6px 0 18px}
+.hs .card{width:100%;max-width:100%}
 .pic{height:150px;border-radius:4px;margin-bottom:14px;background:radial-gradient(circle at 30% 30%,rgba(107,255,199,.5),transparent 50%),linear-gradient(135deg,#0a3d2b,#020c08);display:grid;place-items:center;font-size:44px}
 .chip{display:inline-block;font-size:11px;padding:3px 10px;margin:8px 6px 0 0;border:1px solid var(--ln);border-radius:3px;color:var(--g)}
 .tl{border-left:1px solid var(--ln);margin-left:8px;padding-left:28px}
@@ -118,7 +118,7 @@ footer a{color:var(--g);margin:0 10px}
 <div class="card rv"><div class="ic">⚡</div><h3>Performance Tuning</h3><p>Lighter pages, smoother animation and better Core Web Vitals.</p></div>
 </div></div></section>
 
-<section id="projects"><div class="wrap"><span class="tag rv">Projects</span><h2 class="rv">Selected work</h2><p class="sub rv">Swipe or scroll sideways. Cards tilt with your pointer.</p>
+<section id="projects"><div class="wrap"><span class="tag rv">Projects</span><h2 class="rv">Selected work</h2><p class="sub rv">Scroll down to explore. Cards tilt with your pointer.</p>
 <div class="hs">
 <a class="card tilt" href="https://github.com/ranamijji2-hub/problem-solver" target="_blank" rel="noopener"><div class="pic">🧩</div><h3>Problem Solver</h3><p>A growing collection of web tools in one site.</p><span class="chip">HTML</span><span class="chip">JavaScript</span></a>
 <div class="card tilt"><div class="pic">🔊</div><h3>Audio Compressor</h3><p>Browser-based audio compression tool, in development.</p><span class="chip">Web Audio</span><span class="chip">JS</span></div>
